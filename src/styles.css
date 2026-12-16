@@ -1,1 +1,113 @@
-/* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap');
+@import './app/portfolio.css';
+
+:root {
+	color-scheme: dark;
+	font-family: 'DM Sans', sans-serif;
+	color: #f2f5fa;
+	background: #080b10;
+	font-synthesis: none;
+	text-rendering: optimizeLegibility;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+	font-optical-sizing: auto;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+html {
+	min-width: 320px;
+	scroll-behavior: smooth;
+	scroll-padding-top: 5rem;
+}
+
+body {
+	min-width: 320px;
+	margin: 0;
+}
+
+button,
+a {
+	font: inherit;
+}
+
+a {
+	color: inherit;
+}
+
+::selection {
+	color: white;
+	background: #2878ff;
+}
+
+@keyframes rise-in {
+	from { opacity: 0; transform: translateY(14px); }
+	to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 760px) {
+	.page-wrap,
+	.site-header {
+		width: min(100% - 40px, 560px);
+	}
+
+	.site-header { height: 72px; }
+	.site-nav { gap: 18px; font-size: 11px; }
+	.nav-contact { padding: 9px 10px; }
+	.hero {
+		min-height: auto;
+		grid-template-columns: 1fr;
+		gap: 40px;
+		padding-top: 44px;
+		padding-bottom: 92px;
+	}
+	.hero h1 { max-width: 540px; font-size: clamp(45px, 10vw, 64px); }
+	.hero-art { height: min(72vw, 410px); min-height: 270px; margin-left: 12px; }
+	.hero-image,
+	.image-caption { left: 10px; }
+	.scroll-cue { bottom: 28px; }
+	.work-section { padding: 70px 0 64px; }
+	.section-heading { align-items: start; flex-direction: column; gap: 15px; }
+	.section-heading h2 { font-size: 43px; }
+	.project-grid { grid-template-columns: 1fr; row-gap: 38px; }
+	.project-wide { grid-column: auto; }
+	.project-offset,
+	.project-third { margin-top: 0; }
+	.project-wide .project-image,
+	.project-offset .project-image,
+	.project-third .project-image { height: auto; min-height: 0; aspect-ratio: 1.38; }
+	.sample-note { margin-top: 34px; text-align: left; line-height: 1.6; }
+	.about-section {
+		grid-template-columns: 1fr;
+		gap: 24px;
+		padding-top: 76px;
+		padding-bottom: 76px;
+	}
+	.about-copy h2 { font-size: 39px; }
+	.about-columns { grid-template-columns: 1fr; gap: 17px; }
+	.about-photo { grid-column: 1; height: auto; margin-top: 8px; aspect-ratio: 1.55; }
+	.contact-inner { min-height: 370px; padding-top: 64px; padding-bottom: 60px; }
+	.contact-inner h2 { font-size: 52px; }
+	.contact-doodle { top: 78px; right: -34px; font-size: 145px; opacity: 0.35; }
+	.site-footer { min-height: 76px; }
+	.site-footer p { display: none; }
+}
+
+@media (max-width: 380px) {
+	.site-nav { gap: 12px; }
+	.hero-actions { align-items: start; flex-direction: column; gap: 16px; }
+	.contact-doodle { right: -55px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		scroll-behavior: auto !important;
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+	}
+}
